@@ -1,0 +1,442 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2025.08.30 21:12:41 =~=~=~=~=~=~=~=~=~=~=~=
+login as: admin
+
+
+
+
+User Name:cis [D [D [Dadmin
+Password:*********
+
+
+IT-SWITCH#show vlan
+Created by: D-Default, S-Static, G-GVRP, R-Radius Assigned VLAN, V-Voice VLAN
+
+Vlan       Name           Tagged Ports      UnTagged Ports      Created by    
+---- ----------------- ------------------ ------------------ ---------------- 
+ 1           1                               gi1-28,Po1-8           DV        
+ 10         IT                                                      S         
+ 20        SALES                                                    S         
+ 30      MARKETING                                                  S         
+
+IT-SWITCH#config t
+IT-SWITCH(config)#interface v [D [D [D [D [D [D [D [D [D [D [Dinterface vlan  [D1
+IT-SWITCH(config-if)#exit
+IT-SWITCH(config)#[KIT-SWITCH(config)#exit[KIT-SWITCH(config)#interface vlan1 [D [D [D [D [D
+IT-SWITCH(config)#interface 
+IT-SWITCH(config)#interface e[KIT-SWITCH(config)#interface e[KIT-SWITCH(config)#interface e[KIT-SWITCH(config)#interface e[KIT-SWITCH(config)#interface eth[KIT-SWITCH(config)#interface eth[KIT-SWITCH(config)#interface eth[KIT-SWITCH(config)#interface eth [D [D [Dvlan1
+IT-SWITCH(config-if)#ip address 192.168.1.254 255.255.255.0
+IT-SWITCH(config-if)#exit
+IT-SWITCH(config)#et[KIT-SWITCH(config)#ethtype  [D [D [D [D [D 
+IT-SWITCH(config)#eth 
+IT-SWITCH(config)#eth  [D[KIT-SWITCH(config)#ethtype 
+IT-SWITCH(config)#ethtype login as: admin
+
+
+
+
+User Name:admin
+Password:*********
+
+
+IT-SWITCH#config t
+IT-SWITCH(config)#int[KIT-SWITCH(config)#interface giga[KIT-SWITCH(config)#interface GigabitEthernet 
+IT-SWITCH(config)#interface GigabitEthernet 
+IT-SWITCH(config)#interface GigabitEthernet 
+IT-SWITCH(config)#interface GigabitEthernet 
+IT-SWITCH(config)#interface GigabitEthernet 1[KIT-SWITCH(config)#interface GigabitEthernet 1[KIT-SWITCH(config)#interface GigabitEthernet 1[KIT-SWITCH(config)#interface GigabitEthernet 1 [D0/[KIT-SWITCH(config)#interface GigabitEthernet 0/1
+% bad parameter value
+IT-SWITCH(config)#[KIT-SWITCH(config)#interface GigabitEthernet 0/1 [D [D [D
+% bad parameter value
+IT-SWITCH(config)#[KIT-SWITCH(config)#interface GigabitEthernet 1
+IT-SWITCH(config-if)#no 
+IT-SWITCH(config-if)#no shutdow[KIT-SWITCH(config-if)#no shutdown 
+IT-SWITCH(config-if)#[KIT-SWITCH(config-if)#no shutdown
+IT-SWITCH(config-if)#switchportm[KIT-SWITCH(config-if)#switchportm [D 
+IT-SWITCH(config-if)#switchport m[KIT-SWITCH(config-if)#switchport mode a[KIT-SWITCH(config-if)#switchport mode access 
+IT-SWITCH(config-if)#[KIT-SWITCH(config-if)#switchport mode access[D[D[C[C [D [D [D [D [D [D [D [D [D [D [Daccess vlan 1
+IT-SWITCH(config-if)#e [Dexit
+IT-SWITCH(config)#exit
+IT-SWITCH#sa [D [Dcopy run start
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 04:58:20 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+18-Jun-2019 04:58:21 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#wri[KIT-SWITCH#write 
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 04:58:34 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D18-Jun-2019 04:58:35 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#config t[KIT-SWITCH#config terminal 
+IT-SWITCH(config)#interg [Dface vl[KIT-SWITCH(config)#interface vlan 1 [D [D10
+IT-SWITCH(config-if)#ip adr [Ddress 192.168.10.0 [D1 255 255 [D [D [D [D.255.255.0
+IT-SWITCH(config-if)#[KIT-SWITCH(config-if)#ip address 192.168.10.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D.1 255.255.255.0 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D.1 255.255.255.0 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D2.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D0.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[C[C[C[D[D[D[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [Dexit [D [D [D [Dinterface v[KIT-SWITCH(config-if)#interface vlan  [D20
+IT-SWITCH(config-if)#[KIT-SWITCH(config-if)#interface vlan20[KIT-SWITCH(config-if)#ip address 192.168.10.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D.1 255.255.255.0 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D.1 255.255.255.0 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D2.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D0.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[C[C[C[C[C[C[C[C[C
+IT-SWITCH(config-if)#i[KIT-SWITCH(config-if)#ip [Dnt[KIT-SWITCH(config-if)#interface vlan30
+IT-SWITCH(config-if)#[KIT-SWITCH(config-if)#interface vlan30[KIT-SWITCH(config-if)#ip address 192.168.20.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D.1 255.255.255.0 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D.1 255.255.255.0 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D3.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D0.1 255.255.255.0[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[C[C[C[C[C[C[C[C[C
+IT-SWITCH(config-if)#exit
+IT-SWITCH(config)#exit
+IT-SWITCH#write
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:01:36 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D18-Jun-2019 05:01:38 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#show vlan i[KIT-SWITCH#show vlan internal  [D [D [D [Dface
+% Wrong number of parameters or invalid range, size or characters entered
+IT-SWITCH#[KIT-SWITCH#show vlan interface [D [D [D [D [D [D [D [D [D [D
+Created by: D-Default, S-Static, G-GVRP, R-Radius Assigned VLAN, V-Voice VLAN
+
+Vlan       Name           Tagged Ports      UnTagged Ports      Created by    
+---- ----------------- ------------------ ------------------ ---------------- 
+ 1           1                               gi1-28,Po1-8           DV        
+ 10         IT                                                      S         
+ 20        SALES                                                    S         
+ 30      MARKETING                                                  S         
+
+IT-SWITCH#show interface bri[KIT-SWITCH#show interface bri[KIT-SWITCH#show interface bri[KIT-SWITCH#show interface bri [D [D [Dv[KIT-SWITCH#show interface vl[KIT-SWITCH#show interface vl [D [D
+% missing mandatory parameter
+IT-SWITCH#[KIT-SWITCH#show interface [D [D [D [D [D [D [D [D [Dvlan interface
+% Wrong number of parameters or invalid range, size or characters entered
+IT-SWITCH#[KIT-SWITCH#show vlan interface[D[D[D[D[D[D[D[C[C[C[C[C[C[C [D [D [D [D [D [D [D [D [D [D10
+% Wrong number of parameters or invalid range, size or characters entered
+IT-SWITCH#ip [D [Dshow ip[KIT-SWITCH#show ip i[KIT-SWITCH#show ip inte[KIT-SWITCH#show ip interface bri[KIT-SWITCH#show ip interface bri[KIT-SWITCH#show ip interface bri[KIT-SWITCH#show ip interface bri[KIT-SWITCH#show ip interface bri [D [D [D
+
+
+    IP Address        I/F    I/F Status  Type   Directed  Prec Redirect Status 
+                             admin/oper         Broadcast                      
+------------------ --------- ---------- ------- --------- ---- -------- ------ 
+192.168.1.254/24   vlan 1    UP/UP      Static  disable   No   enable   Valid  
+192.168.10.1/24    vlan 10   UP/DOWN    Static  disable   No   enable   Valid  
+192.168.20.1/24    vlan 20   UP/DOWN    Static  disable   No   enable   Valid  
+192.168.30.1/24    vlan 30   UP/DOWN    Static  disable   No   enable   Valid  
+
+IT-SWITCH#[KIT-SWITCH#show ip interface[KIT-SWITCH#show vlan10[KIT-SWITCH#show vlan interface[KIT-SWITCH#show interface[KIT-SWITCH#show vlan[KIT-SWITCH#show vlan interface[KIT-SWITCH#write[KIT-SWITCH#exit[KIT-SWITCH#ip address 192.168.30.1 255.255.255.0[KIT-SWITCH#interface vlan30[KIT-SWITCH#interface vlan30[KIT-SWITCH#interface vlan30[KIT-SWITCH#interface vlan30 [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [Dconfig t
+IT-SWITCH(config)#int[KIT-SWITCH(config)#interface G[KIT-SWITCH(config)#interface G[KIT-SWITCH(config)#interface GI [Di[KIT-SWITCH(config)#interface GigabitEthernet 2
+IT-SWITCH(config-if)#switch port  [D [D [D [D [D [Dport m[KIT-SWITCH(config-if)#switchport mode acc[KIT-SWITCH(config-if)#switchport mode access 
+IT-SWITCH(config-if)#swit[KIT-SWITCH(config-if)#switchport acc[KIT-SWITCH(config-if)#switchport access   [Dvl[KIT-SWITCH(config-if)#switchport access vlan 10
+IT-SWITCH(config-if)#int[KIT-SWITCH(config-if)#interface G[KIT-SWITCH(config-if)#interface Gi[KIT-SWITCH(config-if)#interface GigabitEthernet 3
+IT-SWITCH(config-if)#swi[KIT-SWITCH(config-if)#switchport m[KIT-SWITCH(config-if)#switchport mode a[KIT-SWITCH(config-if)#switchport mode access 
+IT-SWITCH(config-if)#sw[KIT-SWITCH(config-if)#switchport ac[KIT-SWITCH(config-if)#switchport access vl[KIT-SWITCH(config-if)#switchport access vlan 20
+IT-SWITCH(config-if)#s [Di[KIT-SWITCH(config-if)#ip [Dn[KIT-SWITCH(config-if)#interface g [DG[KIT-SWITCH(config-if)#interface Gi[KIT-SWITCH(config-if)#interface GigabitEthernet 4
+IT-SWITCH(config-if)#a [Dsw[KIT-SWITCH(config-if)#switchport mo[KIT-SWITCH(config-if)#switchport mode ac[KIT-SWITCH(config-if)#switchport mode access 
+IT-SWITCH(config-if)#sw[KIT-SWITCH(config-if)#switchport  acc[KIT-SWITCH(config-if)#switchport access vl[KIT-SWITCH(config-if)#switchport access vlan 30
+IT-SWITCH(config-if)#exit
+IT-SWITCH(config)#exit
+IT-SWITCH#w[KIT-SWITCH#write 
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:08:20 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D18-Jun-2019 05:08:21 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#show run
+config-file-header
+IT-SWITCH
+v2.5.0.83 / RTESLA2.5_930_364_091
+CLI v1.0
+file SSD indicator encrypted
+@
+ssd-control-start
+ssd config
+ssd file passphrase control unrestricted
+no ssd file integrity control
+ssd-control-end cb0a3fdb1f3a1af4e4430033719968c0
+!
+!
+unit-type-control-start
+unit-type unit 1 network gi uplink none
+unit-type-control-end
+!
+vlan database
+vlan 10,20,30
+exit
+voice vlan oui-table add 0001e3 Siemens_AG_phone________
+voice vlan oui-table add 00036b Cisco_phone_____________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 00096e Avaya___________________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 000fe2 H3C_Aolynk______________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 0060b9 Philips_and_NEC_AG_phone
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 00d01e Pingtel_phone___________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 00e075 Polycom/Veritel_phone___
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 00e0bb 3Com_phone______________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       bonjour interface range vlan 1
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       hostname IT-SWITCH
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       username admin password encrypted 1416b3b741b3e592fce2a266068d56ad426fbe82 privilege 15
+ip ssh server
+snmp-server location "IT Department"
+ip name-server  8.8.8.8
+ip telnet server
+!
+interface vlan 1
+ ip address 192.168.1.254 255.255.255.0
+ no ip address dhcp
+!
+interface vlan 10
+ name IT
+ ip address 192.168.10.1 255.255.255.0
+!
+interface vlan 20
+ name SALES
+ ip address 192.168.20.1 255.255.255.0
+!
+interface vlan 30
+ name MARKETING
+ ip address 192.168.30.1 255.255.255.0
+!
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       interface GigabitEthernet2
+ switchport access vlan 10
+!
+interface GigabitEthernet3
+ switchport access vlan 20
+!
+interface GigabitEthernet4
+ switchport access vlan 30
+!
+exit
+IT-SWITCH#config t[KIT-SWITCH#config terminal 
+IT-SWITCH(config)#interface vlan [D [D [D [Drange 
+IT-SWITCH(config)#interface range 5 12 [D [D [D-12[D[D[D[D[D 5-12 [D[D[D[D[D[D 5-12 [D[D[D[D[D[D 5-12 [D[D[D[D[D[D 5-12 [D[D[D[D[D[Da 5-12[D[D[D[D[Dn 5-12[D[D[D[D[Dg 5-12[D[D[D[D[De 5-12[D[D[D[D[D  5-12[D[D[D[D[DG 5-12[D[D[D[D[Di 5-12[D[D[D[D[D[KIT-SWITCH(config)#interface range Gi 5-12[D[D[D[D[D[KIT-SWITCH(config)#interface range Gi 5-12 [D [D [D [D [D[KIT-SWITCH(config)#interface range GigabitEthernet 5-12
+IT-SWITCH(config-if-range)#sw[KIT-SWITCH(config-if-range)#switchport mode access 
+IT-SWITCH(config-if-range)#swo [Dit[KIT-SWITCH(config-if-range)#switchport access v[KIT-SWITCH(config-if-range)#switchport access vlan 10 [D [D [D10
+IT-SWITCH(config-if-range)#no shut[KIT-SWITCH(config-if-range)#no shutdown 
+IT-SWITCH(config-if-range)#wr[KIT-SWITCH(config-if-range)#wrr-queue  [D [D [D [D [D [D [D [D [D [Dexit
+IT-SWITCH(config)#exit
+IT-SWITCH#write
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:21:57 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+18-Jun-2019 05:21:59 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#show run
+config-file-header
+IT-SWITCH
+v2.5.0.83 / RTESLA2.5_930_364_091
+CLI v1.0
+file SSD indicator encrypted
+@
+ssd-control-start
+ssd config
+ssd file passphrase control unrestricted
+no ssd file integrity control
+ssd-control-end cb0a3fdb1f3a1af4e4430033719968c0
+!
+!
+unit-type-control-start
+unit-type unit 1 network gi uplink none
+unit-type-control-end
+!
+vlan database
+vlan 10,20,30
+exit
+voice vlan oui-table add 0001e3 Siemens_AG_phone________
+voice vlan oui-table add 00036b Cisco_phone_____________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 00096e Avaya___________________
+voice vlan oui-table add 000fe2 H3C_Aolynk______________
+voice vlan oui-table add 0060b9 Philips_and_NEC_AG_phone
+voice vlan oui-table add 00d01e Pingtel_phone___________
+voice vlan oui-table add 00e075 Polycom/Veritel_phone___
+voice vlan oui-table add 00e0bb 3Com_phone______________
+bonjour interface range vlan 1
+hostname IT-SWITCH
+username admin password encrypted 1416b3b741b3e592fce2a266068d56ad426fbe82 privilege 15
+ip ssh server
+snmp-server location "IT Department"
+ip name-server  8.8.8.8
+ip telnet server
+!
+interface vlan 1
+ ip address 192.168.1.254 255.255.255.0
+ no ip address dhcp
+!
+interface vlan 10
+ name IT
+ ip address 192.168.10.1 255.255.255.0
+!
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       interface vlan 20
+ name SALES
+ ip address 192.168.20.1 255.255.255.0
+!
+interface vlan 30
+ name MARKETING
+ ip address 192.168.30.1 255.255.255.0
+!
+interface GigabitEthernet2
+ switchport access vlan 10
+!
+interface GigabitEthernet3
+ switchport access vlan 20
+!
+interface GigabitEthernet4
+ switchport access vlan 30
+!
+interface GigabitEthernet5
+ switchport access vlan 10
+!
+interface GigabitEthernet6
+ switchport access vlan 10
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       !
+interface GigabitEthernet7
+ switchport access vlan 10
+!
+interface GigabitEthernet8
+ switchport access vlan 10
+!
+interface GigabitEthernet9
+ switchport access vlan 10
+!
+interface GigabitEthernet10
+ switchport access vlan 10
+!
+interface GigabitEthernet11
+ switchport access vlan 10
+!
+interface GigabitEthernet12
+ switchport access vlan 10
+!
+exit
+IT-SWITCH#cof[KIT-SWITCH#cof [Dn[KIT-SWITCH#configure t[KIT-SWITCH#configure terminal 
+IT-SWITCH(config)#int[KIT-SWITCH(config)#interface Gi[KIT-SWITCH(config)#interface GigabitEthernet range 13-18
+% bad parameter value
+IT-SWITCH(config)#[KIT-SWITCH(config)#interface GigabitEthernet range 13-18[D[D[D[D[D[D 13-18 [D[D[D[D[D[D[D 13-18 [D[D[D[D[D[D[D 13-18 [D[D[D[D[D[D[D 13-18 [D[D[D[D[D[D[D 13-18 [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[DrGigabitEthernet  13-18[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[DaGigabitEthernet  13-18[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[DnGigabitEthernet  13-18[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[DgGigabitEthernet  13-18[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[DeGigabitEthernet  13-18[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D GigabitEthernet  13-18[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C3-18 [D[D[D[D[D13-18[D[D[D[D[D[D 13-18 [D[D[D[D[D[D[D[KIT-SWITCH(config)#configure terminal[KIT-SWITCH(config)#interface GigabitEthernet range 13-18[D[D[D[D[D[D[C[C[C[C[C[C [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [Dr[KIT-SWITCH(config)#interface range G[KIT-SWITCH(config)#interface range Gi[KIT-SWITCH(config)#interface range GigabitEthernet 13-18
+IT-SWITCH(config-if-range)#switch[KIT-SWITCH(config-if-range)#switchport mo[KIT-SWITCH(config-if-range)#switchport mode a[KIT-SWITCH(config-if-range)#switchport mode access 
+IT-SWITCH(config-if-range)#sw[KIT-SWITCH(config-if-range)#switchport ac[KIT-SWITCH(config-if-range)#switchport access vlan30 [D [D20
+IT-SWITCH(config-if-range)#no s[KIT-SWITCH(config-if-range)#no sh[KIT-SWITCH(config-if-range)#no shutdown 
+IT-SWITCH(config-if-range)#exit
+IT-SWITCH(config)#e[KIT-SWITCH(config)#ex[KIT-SWITCH(config)#exit 
+IT-SWITCH#w[KIT-SWITCH#write 
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:25:10 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+18-Jun-2019 05:25:12 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#c[KIT-SWITCH#co[KIT-SWITCH#co [D [Dcon[KIT-SWITCH#configure te[KIT-SWITCH#configure terminal 
+IT-SWITCH(config)#in[KIT-SWITCH(config)#interface Gi[KIT-SWITCH(config)#interface GigabitEthernet  [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [Drange g [DG [D [D [D [D [D [D [Dr[KIT-SWITCH(config)#interface range G[KIT-SWITCH(config)#interface range Gi[KIT-SWITCH(config)#interface range GigabitEthernet 19-24
+IT-SWITCH(config-if-range)#in[KIT-SWITCH(config-if-range)#interface  [D [D [D [D [D [D [D [D [D [Dsw[KIT-SWITCH(config-if-range)#switchport mo[KIT-SWITCH(config-if-range)#switchport mode ac[KIT-SWITCH(config-if-range)#switchport mode access 
+IT-SWITCH(config-if-range)#sw[KIT-SWITCH(config-if-range)#switchport a[KIT-SWITCH(config-if-range)#switchport access vl[KIT-SWITCH(config-if-range)#switchport access vlan  [D30
+IT-SWITCH(config-if-range)#no shutdown
+IT-SWITCH(config-if-range)#exit
+IT-SWITCH(config)#exit
+IT-SWITCH#wr[KIT-SWITCH#write 
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:26:51 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+18-Jun-2019 05:26:53 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#sj [Dhow run
+config-file-header
+IT-SWITCH
+v2.5.0.83 / RTESLA2.5_930_364_091
+CLI v1.0
+file SSD indicator encrypted
+@
+ssd-control-start
+ssd config
+ssd file passphrase control unrestricted
+no ssd file integrity control
+ssd-control-end cb0a3fdb1f3a1af4e4430033719968c0
+!
+!
+unit-type-control-start
+unit-type unit 1 network gi uplink none
+unit-type-control-end
+!
+vlan database
+vlan 10,20,30
+exit
+voice vlan oui-table add 0001e3 Siemens_AG_phone________
+voice vlan oui-table add 00036b Cisco_phone_____________
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       voice vlan oui-table add 00096e Avaya___________________
+voice vlan oui-table add 000fe2 H3C_Aolynk______________
+voice vlan oui-table add 0060b9 Philips_and_NEC_AG_phone
+voice vlan oui-table add 00d01e Pingtel_phone___________
+voice vlan oui-table add 00e075 Polycom/Veritel_phone___
+voice vlan oui-table add 00e0bb 3Com_phone______________
+bonjour interface range vlan 1
+hostname IT-SWITCH
+username admin password encrypted 1416b3b741b3e592fce2a266068d56ad426fbe82 privilege 15
+ip ssh server
+snmp-server location "IT Department"
+ip name-server  8.8.8.8
+ip telnet server
+!
+interface vlan 1
+ ip address 192.168.1.254 255.255.255.0
+ no ip address dhcp
+!
+interface vlan 10
+ name IT
+ ip address 192.168.10.1 255.255.255.0
+!
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       interface vlan 20
+ name SALES
+ ip address 192.168.20.1 255.255.255.0
+!
+interface vlan 30
+ name MARKETING
+ ip address 192.168.30.1 255.255.255.0
+!
+interface GigabitEthernet2
+ switchport access vlan 10
+!
+interface GigabitEthernet3
+ switchport access vlan 20
+!
+interface GigabitEthernet4
+ switchport access vlan 30
+!
+interface GigabitEthernet5
+ switchport access vlan 10
+!
+interface GigabitEthernet6
+ switchport access vlan 10
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       !
+interface GigabitEthernet7
+ switchport access vlan 10
+!
+interface GigabitEthernet8
+ switchport access vlan 10
+!
+interface GigabitEthernet9
+ switchport access vlan 10
+!
+interface GigabitEthernet10
+ switchport access vlan 10
+!
+interface GigabitEthernet11
+ switchport access vlan 10
+!
+interface GigabitEthernet12
+ switchport access vlan 10
+!
+interface GigabitEthernet13
+ switchport access vlan 20
+!
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                       interface GigabitEthernet14
+ switchport access vlan 20
+!
+interface GigabitEthernet15
+ switchport access vlan 20
+!
+interface GigabitEthernet16
+ switchport access vlan 20
+!
+interface GigabitEthernet17
+ switchport access vlan 20
+!
+interface GigabitEthernet18
+ switchport access vlan 20
+!
+interface GigabitEthernet19
+ switchport access vlan 30
+!
+interface GigabitEthernet20
+ switchport access vlan 30
+!
+interface GigabitEthernet21
+[0mMore: <space>,  Quit: q or CTRL+Z, One line: <return>                                                        switchport access vlan 30
+!
+interface GigabitEthernet22
+ switchport access vlan 30
+!
+interface GigabitEthernet23
+ switchport access vlan 30
+!
+interface GigabitEthernet24
+ switchport access vlan 30
+!
+exit
+IT-SWITCH#exit
+

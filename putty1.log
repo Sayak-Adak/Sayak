@@ -1,0 +1,43 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2025.08.30 20:52:41 =~=~=~=~=~=~=~=~=~=~=~=
+login as: admin
+
+
+
+
+User Name:admin
+Password:*********
+
+
+IT-SWITCH#show vlan
+Created by: D-Default, S-Static, G-GVRP, R-Radius Assigned VLAN, V-Voice VLAN
+
+Vlan       Name           Tagged Ports      UnTagged Ports      Created by    
+---- ----------------- ------------------ ------------------ ---------------- 
+ 1           1                               gi1-28,Po1-8           DV        
+ 10         IT                                                      S         
+
+IT-SWITCH#config ter[KIT-SWITCH#config terminal  [D
+IT-SWITCH(config)#vlan 20 name SALES
+IT-SWITCH(config)#[KIT-SWITCH(config)#vlan 20 name SALES[D[D[D[D[D[D[D[D[D[D[D[D0 name SALES [D[D[D[D[D[D[D[D[D[D[D[D[D30 name SALES[D[D[D[D[D[D[D[D[D[D[D[D[C[C[C[C[C[C[C[C[C[C[C[C [D [D [D [D [Dmar [D [D [DMARKETING
+IT-SWITCH(config)#exit
+IT-SWITCH#[KIT-SWITCH#exit[KIT-SWITCH#vlan 30 name MARKETING[KIT-SWITCH#vlan 20 name SALES[KIT-SWITCH#config terminal [D [D [D [D [D [D [D [D [D [D [D [D [D [D [Dcopy run start
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:16:47 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D18-Jun-2019 05:16:49 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#show vlan
+Created by: D-Default, S-Static, G-GVRP, R-Radius Assigned VLAN, V-Voice VLAN
+
+Vlan       Name           Tagged Ports      UnTagged Ports      Created by    
+---- ----------------- ------------------ ------------------ ---------------- 
+ 1           1                               gi1-28,Po1-8           DV        
+ 10         IT                                                      S         
+ 20        SALES                                                    S         
+ 30      MARKETING                                                  S         
+
+IT-SWITCH#[KIT-SWITCH#show vlan[KIT-SWITCH#copy run start[KIT-SWITCH#exit[KIT-SWITCH#vlan 30 name MARKETING[KIT-SWITCH#vlan 20 name SALES[KIT-SWITCH#config terminal
+IT-SWITCH(config)#interface v[KIT-SWITCH(config)#interface vlan 10[D[D10 [D[D[D[C[C 192.168.10.1 255.255.255.0
+% bad parameter value
+IT-SWITCH(config)#in[KIT-SWITCH(config)#interface vlan  [D10
+IT-SWITCH(config-if)#[KIT-SWITCH(config-if)#interface vlan10[KIT-SWITCH(config-if)#interface vlan10 192.168.10.1 255.255.255.0 [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [D [Dip address[KIT-SWITCH(config-if)#ip address 192.168.10.1 255.255.255.0
+

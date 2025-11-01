@@ -1,0 +1,59 @@
+=~=~=~=~=~=~=~=~=~=~=~= PuTTY log 2025.08.30 20:40:12 =~=~=~=~=~=~=~=~=~=~=~=
+login as: admin
+
+
+
+
+User Name:admin
+Password:*********
+
+
+IT-SWITCH#hostname SALAES
+% Unrecognized command
+IT-SWITCH#config te[KIT-SWITCH#config terminal  [D
+IT-SWITCH(config)#[KIT-SWITCH(config)#config terminal[KIT-SWITCH(config)#hostname SALAES
+SALAES(config)#ls [D [Dls
+% Unrecognized command
+SALAES(config)#shw [Dow VLAN; [D [D [D [D [Dc [Dvlan
+% Unrecognized command
+SALAES(config)#exit
+SALAES#show vila [D [D [Dlan
+Created by: D-Default, S-Static, G-GVRP, R-Radius Assigned VLAN, V-Voice VLAN
+
+Vlan       Name           Tagged Ports      UnTagged Ports      Created by    
+---- ----------------- ------------------ ------------------ ---------------- 
+ 1           1                               gi1-28,Po1-8           DV        
+
+SALAES#[KSALAES#show vlan[KSALAES#exit[KSALAES#show vlan[KSALAES#ls[KSALAES#hostname SALAES[KSALAES#config terminal
+SALAES(config)#[KSALAES(config)#config terminal[KSALAES(config)#show vlan[KSALAES(config)#exit[KSALAES(config)#show vlan[KSALAES(config)#ls[KSALAES(config)#hostname SALAES [D [D [D [D [D [DIT-SWITCH
+IT-SWITCH(config)#copy run start
+% Unrecognized command
+IT-SWITCH(config)#[KIT-SWITCH(config)#copy run start[KIT-SWITCH(config)#hostname IT-SWITCH[KIT-SWITCH(config)#config terminal[KIT-SWITCH(config)#show vlan[KIT-SWITCH(config)#exit
+IT-SWITCH#[KIT-SWITCH#exit[KIT-SWITCH#copy run start
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:10:32 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D18-Jun-2019 05:10:33 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#[KIT-SWITCH#copy run start[KIT-SWITCH#exit[KIT-SWITCH#copy run start[KIT-SWITCH#exit[KIT-SWITCH#copy run start18-Jun-2019 05:11:09 %AAA-I-DISCONNECT: http connection for user admin, source 192.168.1.100 destination 192.168.1.254 TERMINATED
+[KIT-SWITCH#exit[KIT-SWITCH#copy run start[KIT-SWITCH#copy run start[KIT-SWITCH#copy run start[KIT-SWITCH#exit[KIT-SWITCH#copy run start[KIT-SWITCH#hostname IT-SWITCH[KIT-SWITCH#config terminal
+IT-SWITCH(config)#vlan  [D [D [D [D [Dcreate vlan 10 name IT
+% Unrecognized command
+IT-SWITCH(config)#[KIT-SWITCH(config)#create vlan 10 name IT[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D vlan 10 name IT [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D vlan 10 name IT [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D vlan 10 name IT [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D vlan 10 name IT [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D vlan 10 name IT [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D vlan 10 name IT [D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH(config)#exit
+IT-SWITCH#show vlan
+Created by: D-Default, S-Static, G-GVRP, R-Radius Assigned VLAN, V-Voice VLAN
+
+Vlan       Name           Tagged Ports      UnTagged Ports      Created by    
+---- ----------------- ------------------ ------------------ ---------------- 
+ 1           1                               gi1-28,Po1-8           DV        
+ 10         IT                                                      S         
+
+IT-SWITCH#copy run start
+Overwrite file [startup-config].... (Y/N)[[1mN[0m] ?Y
+18-Jun-2019 05:13:01 %COPY-I-FILECPY: Files Copy - source URL running-config destination URL flash://system/configuration/startup-config
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[KCopy succeeded[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D18-Jun-2019 05:13:03 %COPY-N-TRAP: The copy operation was completed successfully
+[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D[D
+IT-SWITCH#[KIT-SWITCH#copy run start[KIT-SWITCH#show vlan[KIT-SWITCH#exit[KIT-SWITCH#vlan 10 name IT[D[D[D[D[D[D[D[D name IT [D[D[D[D[D[D[D[D[D name IT [D[D[D[D[D[D[D[D[D2 name IT[D[D[D[D[D[D[D[D0 name IT[D[D[D[D[D[D[D[D[C[C[C[C[C[C[C[C [D [DSALES
+% Unrecognized command
+IT-SWITCH#exit
+
